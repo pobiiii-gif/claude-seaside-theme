@@ -17,3 +17,7 @@ In Claude Code:
 - `plugins/seaside-morning/` — the plugin
   - `hooks/register.tsx` — sets the theme and renders the backdrop
   - `hooks/scene.ts` — generated SVG scene (rebuild with `node tools/make-scene.mjs`)
+
+## License
+
+MIT. See [LICENSE](LICENSE).

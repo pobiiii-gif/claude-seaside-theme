@@ -1,0 +1,18 @@
+{
+  "name": "claude-seaside-theme",
+  "owner": { "name": "claude-seaside-theme maintainers" },
+  "metadata": {
+    "description": "A calm pixel-art seaside sunrise theme for the Claude desktop app.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "seaside-morning",
+      "source": "./plugins/seaside-morning",
+      "description": "A calm pixel-art seaside sunrise theme for the desktop app, light mode.",
+      "version": "0.1.0",
+      "category": "theme",
+      "keywords": ["theme", "pixel-art", "backdrop", "light-mode"]
+    }
+  ]
+}
